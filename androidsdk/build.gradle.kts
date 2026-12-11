@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "co.dfns"
-version = "1.0.1"
+version = "1.0.2"
 
 android {
     namespace = "co.dfns.androidsdk"
